@@ -118,6 +118,12 @@ Todos los cambios relevantes de Rocketbot Orchestrator, por versión. La versió
 - Las acciones que modifican datos quedan registradas en los logs de usuario con la marca **[MCP]**.
 - Si los datos enviados no son válidos, el asistente recibe el motivo del error para poder corregirlos.
 
+**Mejorado**
+
+- Actualizaciones en las tools de MCP para la creación de crons, creación y update de robots en processes.
+- Mejoras para las validaciones en todas las tools de MCP, validación de variables y mensajes de error.
+
+
 ### ⚠️ Antes y después de actualizar
 
 - **Process Control:** ver y modificar los destinatarios ahora requiere los nuevos permisos extra. Los administradores los tienen por defecto; para los demás roles, asignalos desde **Roles**.
