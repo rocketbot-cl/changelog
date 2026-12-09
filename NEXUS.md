@@ -224,6 +224,20 @@ Todos los cambios relevantes de Nexus, por versión. La versión más nueva va p
 
 - Mejora de la ejecución de JavaScript en las máquinas virtuales.
 
+#### Tabla de datos: selección de filas
+
+- Hacer clic en una fila ya no cambia la selección. Antes, el clic dejaba seleccionada solo esa fila y se perdían los checkboxes marcados.
+- La última fila en la que se hizo clic se marca con una barra de color a la izquierda.
+- Las filas seleccionadas se resaltan con el color de acento y conservan su propio color de fondo. Antes se pintaban de rojo.
+- Con un filtro aplicado, el checkbox del encabezado selecciona solo las filas que pasan el filtro, en todas las páginas. Antes seleccionaba también las filas ocultas.
+- La selección se mantiene al editar una celda, cuando cambian los datos o cuando se borra una fila.
+- Las filas seleccionadas, sus ids y la cantidad se pueden usar en bindings y scripts.
+
+#### Nuevo componente: Xperience Files
+
+- Muestra el archivo cargado en un formulario de Xperience: vista previa de imágenes y PDF, y descarga de cualquier tipo de archivo. Las dos opciones se pueden desactivar.
+- Se configura con un Data Source de Rocketbot Orchestrator, el Form ID, el campo del formulario y el Queue ID, que puede ser un valor fijo o un binding.
+
 ### ⚠️ Antes y después de actualizar
 
 - **Gateway On-Premises:** si te conectás a SQL Server o PostgreSQL a través del gateway, descargá la versión nueva desde la sección Gateway de tu aplicación e instalala para recibir las correcciones.
