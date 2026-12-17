@@ -224,6 +224,10 @@ Todos los cambios relevantes de Nexus, por versión. La versión más nueva va p
 
 - Mejora de la ejecución de JavaScript en las máquinas virtuales.
 
+#### Hotfix: Asistente MCP
+
+- Mejora del asistente MCP al trabajar con API Calls.
+
 #### Tabla de datos: selección de filas
 
 - Hacer clic en una fila ya no cambia la selección. Antes, el clic dejaba seleccionada solo esa fila y se perdían los checkboxes marcados.
