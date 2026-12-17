@@ -237,6 +237,19 @@ Todos los cambios relevantes de Nexus, por versión. La versión más nueva va p
 
 - Muestra el archivo cargado en un formulario de Xperience: vista previa de imágenes y PDF, y descarga de cualquier tipo de archivo. Las dos opciones se pueden desactivar.
 - Se configura con un Data Source de Rocketbot Orchestrator, el Form ID, el campo del formulario y el Queue ID, que puede ser un valor fijo o un binding.
+- Funciona también con queues ya procesados.
+
+#### Nuevo componente: Data Export
+
+- Botón que descarga una lista de la app en Excel (.xlsx o .xls) o CSV, con opción de elegir las columnas y sus títulos.
+
+#### Tiempos de carga
+
+- Optimización de tiempos de carga.
+
+#### Hotfix: CSS personalizado de pantallas
+
+- En el editor, el CSS de una pantalla ahora se aplica solo al lienzo y ya no cambia el resto del editor.
 
 ### ⚠️ Antes y después de actualizar
 
