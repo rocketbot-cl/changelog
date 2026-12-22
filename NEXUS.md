@@ -255,6 +255,10 @@ Todos los cambios relevantes de Nexus, por versión. La versión más nueva va p
 
 - En el editor, el CSS de una pantalla ahora se aplica solo al lienzo y ya no cambia el resto del editor.
 
+#### Hotfix: usuarios de la app
+
+- El Owner de la entidad puede invitar y quitar usuarios de una app aunque esté invitado con otro rol.
+
 ### ⚠️ Antes y después de actualizar
 
 - **Gateway On-Premises:** si te conectás a SQL Server o PostgreSQL a través del gateway, descargá la versión nueva desde la sección Gateway de tu aplicación e instalala para recibir las correcciones.
